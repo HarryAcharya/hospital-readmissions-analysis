@@ -1,0 +1,6 @@
+Metric,Logistic Regression,XGBoost,Delta
+AUC-ROC,0.65,0.652,0.002
+Average Precision,0.171,0.176,0.005
+Top-100 precision,0.32,0.32,0.0
+Top-500 precision,0.298,0.3,0.002
+Top-1000 precision,0.244,0.251,0.007

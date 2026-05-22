@@ -1,0 +1,6 @@
+metric,value
+AUC-ROC,0.652
+Average Precision,0.176
+Top-100 precision,0.32
+Top-500 precision,0.3
+Top-1000 precision,0.251

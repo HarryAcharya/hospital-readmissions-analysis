@@ -1,0 +1,10 @@
+metric,value
+AUC-ROC,0.65
+Average Precision,0.171
+Top-100 precision,0.32
+Top-500 precision,0.298
+Top-1000 precision,0.244
+Test set base rate,0.09
+Train size,55992.0
+Test size,13998.0
+Features used,79.0

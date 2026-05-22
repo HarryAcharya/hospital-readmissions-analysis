@@ -1,0 +1,38 @@
+segment_type,segment_value,encounters,readmissions,readmit_rate_pct,lift_vs_book
+Age,[0-10),153,3,1.96,0.22
+Age,[10-20),534,26,4.87,0.54
+Age,[20-30),1121,83,7.4,0.82
+Age,[30-40),2692,188,6.98,0.78
+Age,[40-50),6828,506,7.41,0.83
+Age,[50-60),12351,880,7.12,0.79
+Age,[60-70),15689,1415,9.02,1.0
+Age,[70-80),17751,1817,10.24,1.14
+Age,[80-90),11110,1199,10.79,1.2
+Age,[90-100),1761,168,9.54,1.06
+Primary Diagnosis,Circulatory,21390,2070,9.68,1.08
+Primary Diagnosis,Diabetes,5748,524,9.12,1.02
+Primary Diagnosis,Digestive,6488,520,8.01,0.89
+Primary Diagnosis,Genitourinary,3441,309,8.98,1.0
+Primary Diagnosis,Injury,4696,507,10.8,1.2
+Primary Diagnosis,Musculoskeletal,4064,341,8.39,0.93
+Primary Diagnosis,Neoplasms,2538,230,9.06,1.01
+Primary Diagnosis,Other,12124,1089,8.98,1.0
+Primary Diagnosis,Respiratory,9491,693,7.3,0.81
+Primary Diagnosis,Unknown,10,2,20.0,2.23
+Prior Inpatient Stays,0 prior,61795,5023,8.13,0.91
+Prior Inpatient Stays,1 prior,5798,747,12.88,1.43
+Prior Inpatient Stays,2-3 prior,1964,388,19.76,2.2
+Prior Inpatient Stays,4+ prior,433,127,29.33,3.27
+Discharge Disposition,18: Disposition unknown,2474,251,10.15,1.13
+Discharge Disposition,1: Home (self-care),44322,3079,6.95,0.77
+Discharge Disposition,22: Discharged to rehab,1411,372,26.36,2.94
+Discharge Disposition,25: Not mapped,778,48,6.17,0.69
+Discharge Disposition,2: Another hospital,1541,212,13.76,1.53
+Discharge Disposition,3: Skilled nursing (SNF),8790,1180,13.42,1.49
+Discharge Disposition,5: Other inpatient,913,188,20.59,2.29
+Discharge Disposition,6: Home w/ home health,8291,791,9.54,1.06
+Length of Stay,1 day,10470,685,6.54,0.73
+Length of Stay,2-3 days,24676,1962,7.95,0.89
+Length of Stay,4-6 days,21172,2040,9.64,1.07
+Length of Stay,7-9 days,8657,1031,11.91,1.33
+Length of Stay,10+ days,5015,567,11.31,1.26
